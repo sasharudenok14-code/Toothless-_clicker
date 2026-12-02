@@ -53,7 +53,7 @@ button{font-family:inherit}.name{font-size:24px;font-weight:900}.level{color:var
 (()=>{
 'use strict';
 const $=id=>document.getElementById(id);
-const defaults={fish:0,gems:0,total:0,power:1,clickMult:1,auto:0,level:1,xp:0,taps:0,buys:0,seconds:0,owned:[true,false,false,false],costs:[25,100,300,900,2500,7000],counts:[0,0,0,0,0,0],claimed:[],sound:false};
+const defaults={fish:0,gems:0,total:0,power:1,clickMult:1,auto:0,selectedDragon:0,level:1,xp:0,taps:0,buys:0,seconds:0,owned:[true,false,false,false],costs:[25,100,300,900,2500,7000],counts:[0,0,0,0,0,0],claimed:[],sound:false};
 let s={...defaults};
 try{const old=JSON.parse(localStorage.getItem('toothlessSave'));if(old&&typeof old==='object')s={...defaults,...old};}catch(e){}
 // Repair old or incomplete saves so one bad save cannot break the whole game.
